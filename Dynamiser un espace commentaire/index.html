@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Commentaire</title>
+    <link rel="stylesheet" href="assets.css/design.css">
+</head>
+
+<body>
+    <div class="boite">
+        
+        <div id="boiteACommentaires"></div>
+
+        <div class="commentaire">
+            <h3>Écrire un commentaire</h3>
+
+            <div class="prenom">
+                <div class="nom">
+                    <label for="prenom"><strong>Prénom</strong></label>
+                    <input type="text" id="prenom">
+                </div>
+
+                <div class="nom">
+                    <label for="nom"><strong>Nom</strong></label>
+                    <input type="text" id="nom">
+                </div>
+            </div>
+
+            <br>
+
+            <div class="zoneCommentaires">
+                <label for="commentaire"><strong>Commentaire</strong></label>
+                <span id="compteur">Max. 500 caractères</span>
+            </div>
+
+            <textarea id="commentaire"></textarea>
+        </div>
+
+        <div class="bouton">
+            <button id="envoyer" style="background-color: rgba(47, 255, 151, 0.575);">Envoyer</button>
+        </div>
+
+    </div> <script src="javascript/commentaire.js"></script>
+</body>
+</html>
